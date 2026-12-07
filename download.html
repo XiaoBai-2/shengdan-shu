@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#050a09">
+<title>圣诞树 · 下载与使用</title>
+<style>
+  :root{--bg:#050a09;--panel:#0c1512;--line:#22312b;--ink:#e8efe9;--mut:#93a49b;--gold:#f3c969}
+  *{box-sizing:border-box}
+  body{margin:0;background:radial-gradient(circle at 78% 8%,#123126 0,#07100d 42%,#040807 100%);color:var(--ink);font:16px/1.75 "Songti SC","Noto Serif CJK SC",Georgia,serif;min-height:100vh}
+  main{max-width:760px;margin:0 auto;padding:56px 24px 72px}
+  .kicker{color:var(--gold);letter-spacing:.28em;font-size:12px;margin:0 0 10px}
+  h1{font-size:34px;line-height:1.25;margin:0 0 14px;font-weight:600}
+  .lead{color:var(--mut);margin:0 0 36px;max-width:620px}
+  h2{font-size:20px;margin:38px 0 14px;font-weight:600}
+  .card{border:1px solid var(--line);background:linear-gradient(180deg,rgba(18,32,27,.9),rgba(9,17,14,.9));border-radius:14px;padding:20px 22px;margin:0 0 14px}
+  .card h3{margin:0 0 6px;font-size:17px;font-weight:600}
+  .card p{margin:0 0 14px;color:var(--mut);font-size:14.5px}
+  .btns{display:flex;flex-wrap:wrap;gap:10px}
+  a.btn{display:inline-block;padding:10px 18px;border-radius:10px;text-decoration:none;font-size:14.5px;border:1px solid #3a4b42;color:var(--ink);background:#16231d;transition:.18s}
+  a.btn:hover{background:#1d2f27;border-color:#5b7467}
+  a.primary{background:var(--gold);border-color:var(--gold);color:#231a06;font-weight:600}
+  a.primary:hover{background:#ffd984}
+  ol,ul{padding-left:22px;margin:0 0 6px;color:var(--mut)}
+  li{margin:4px 0}
+  .note{font-size:13.5px;color:#7f9088;border-top:1px solid var(--line);margin-top:42px;padding-top:18px}
+  .tag{display:inline-block;font-size:12px;color:var(--gold);border:1px solid #4d4222;border-radius:99px;padding:1px 10px;margin-left:8px;vertical-align:2px}
+  code{background:#101b16;border:1px solid #223129;border-radius:5px;padding:1px 6px;font-size:13px;color:#cfe0d5}
+</style>
+</head>
+<body>
+<main>
+  <p class="kicker">MERRY CHRISTMAS</p>
+  <h1>圣诞树 · 下载与使用</h1>
+  <p class="lead">两个版本，都是单文件网页。电脑上打开是竖屏构图，手机上是星夜构图。下面下载或直接打开，都不用注册。网页不上传照片，不注册，不登录。</p>
+
+  <div class="card">
+    <h3>先直接打开看看</h3>
+    <p>不用下载，点开就是完整页面。</p>
+    <div class="btns">
+      <a class="btn primary" href="./xmas-desktop.html">电脑版</a>
+      <a class="btn" href="./mobile.html">手机版</a>
+    </div>
+  </div>
+
+  <h2>下载到本地</h2>
+
+  <div class="card">
+    <h3>电脑版 · 单文件 <span class="tag">推荐</span></h3>
+    <p>约 3.2 MB。字体、脚本、示例照片都装在这一个 HTML 里，断网也能打开。下载后双击，用浏览器打开即可。</p>
+    <div class="btns">
+      <a class="btn primary" href="./xmas-desktop.html" download="圣诞树-电脑版.html">下载单文件 HTML</a>
+      <a class="btn" href="https://github.com/XiaoBai-2/shengdan-shu/releases/latest/download/christmas-tree-desktop.zip">下载压缩包（含素材）</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>手机版 · 单文件</h3>
+    <p>约 2 MB。发给别人，对方用手机浏览器打开。双击屏幕撒星，滑动旋转。</p>
+    <div class="btns">
+      <a class="btn" href="./mobile.html" download="圣诞树-手机版.html">下载手机版 HTML</a>
+      <a class="btn" href="https://github.com/XiaoBai-2/shengdan-shu/releases/latest/download/christmas-tree-all.zip">下载双版本合集</a>
+    </div>
+  </div>
+
+  <h2>在微信里怎么用</h2>
+  <div class="card">
+    <ol>
+      <li>把在线链接发给自己或收藏，写文章时插进「阅读原文」或正文。</li>
+      <li>要把文件发给别人，先把 HTML 文件发送到聊天，对方点开后选「用浏览器打开」。</li>
+      <li>电脑上最稳：下载单文件，双击打开，再按 <code>F11</code> 全屏。</li>
+      <li>页面上可以挂自己的照片、写一句话、存成 PNG 卡片。照片只留在本机浏览器里。</li>
+    </ol>
+  </div>
+
+  <p class="note">电脑版的摄像头手势要联网加载模型；不联网时，用鼠标划过树也能互动。页面没有后端，照片和留言不会上传到任何服务器。</p>
+</main>
+</body>
+</html>
