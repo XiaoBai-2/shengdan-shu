@@ -1,6 +1,6 @@
 # 圣诞树网页（电脑版 + 手机版）
 
-在线打开：<https://wy01282002.github.io/shengdan-shu/>
+在线打开：<https://xiaobai-2.github.io/shengdan-shu/>
 
 一个纯前端的圣诞树页面，打开就能用。不注册、不登录，照片和留言只留在你自己的浏览器里。
 
@@ -9,12 +9,12 @@
 - 电脑版：仓库首页 `index.html`，电脑上打开，左侧是文案，右边是树
 - 手机版：`mobile.html`，手机上打开，星夜构图，双击撒星
 
-下载页：<https://wy01282002.github.io/shengdan-shu/download.html>
+下载页：<https://xiaobai-2.github.io/shengdan-shu/download.html>
 
 ## 下载
 
 - 电脑版单文件：`xmas-desktop.html`，双击用浏览器打开。字体、脚本、示例照片都装在一个文件里，断网也能看。
-- 电脑版压缩包：见 [Releases](https://github.com/wy01282002/shengdan-shu/releases/latest)，解压后打开 `index.html`。
+- 电脑版压缩包：见 [Releases](https://github.com/XiaoBai-2/shengdan-shu/releases/latest)，解压后打开 `index.html`。
 - 手机版单文件：`mobile.html`，发给别人用手机浏览器打开。
 
 ## 电脑版能做什么
